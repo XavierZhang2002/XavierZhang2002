@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T12:56:25Z",
+  "updatedAt": "2026-12-03T17:03:13Z",
   "sources": {},
   "citations": {
-    "citations": 70,
+    "citations": 71,
     "hIndex": 2,
     "i10Index": 1,
     "source": "serpapi",
@@ -18,7 +18,7 @@
     {
       "repo": "XavierZhang2002/ICR_Probe",
       "url": "https://github.com/XavierZhang2002/ICR_Probe",
-      "stars": 62
+      "stars": 65
     },
     {
       "repo": "XavierZhang2002/BID",
@@ -31,5 +31,5 @@
       "stars": 9
     }
   ],
-  "stars": 95
+  "stars": 98
 }
